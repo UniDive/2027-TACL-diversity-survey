@@ -3,7 +3,7 @@ TACL diversity survey - paper analysis
 This repository is related to the TACL paper:
   * Louis Estève, Marie-Catherine de Marneffe, Nurit Melnik, Agata Savary, Olha Kanishcheva. _A survey of diversity quantification in natural language processing: The why, what, where and how_. To appear in the Transactions of the Association of Computational Linguistics.
 
-The repository contains the details of the manual analysis of over 300 papers from the ACL Anthology in 2019-mid-2024, containing _diversity_ or _diverse_ in their titles. This manual analysis underlies the construction of a unified NLP-specific framework aimed at conceptualizing and systemitizing diversity quantification in NLP.
+The repository contains the details of the manual analysis of over 300 papers from the ACL Anthology in 2019-mid-2024, containing _diversity_ or _diverse_ in their titles. This manual analysis underlies the construction of a unified NLP-specific framework aimed at conceptualizing and systematizing diversity quantification in NLP.
 The team of paper annotators consists of:
 * Louis Estève
 * Marie-Catherine de Marneffe
@@ -12,5 +12,3 @@ The team of paper annotators consists of:
 * Olha Kanishcheva
 * Irina Lobzhanidze
 * Giedrė Valūnaitė Oleškevičienė
-
-
