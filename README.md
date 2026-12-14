@@ -25,6 +25,6 @@ The correspondance between the column entitled _HOW: Family of diversity measure
 | dAvePairwise | average-paitwise-distance |
 | dVolume      | volume                    |
 | dDistOth     | distance-other            |
-|--------------|---------------------------[
+|--------------|---------------------------|
 
 
