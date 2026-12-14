@@ -12,29 +12,3 @@ The team of paper annotators consists of:
 * Olha Kanishcheva
 * Irina Lobzhanidze
 * Giedrė Valūnaitė Oleškevičienė
-
-The correspondance between the column entitled _HOW: Family of diversity measures_ and the families of measures descrobed in the paper is the following:
- * Mesures **conforming** to [(Stirling, 2007)](https://doi.org/10.1098/rsif.2007.0213).
-
-| Paper        | Spreadheet                |
-|--------------|---------------------------|
-| dRichness    | richness                  |
-| dBalance     | balance                   |
-| dEntropy     | entropy                   |
-| dVBOth       | variety-balance-other     |
-| dAvePairwise | average-paitwise-distance |
-| dVolume      | volume                    |
-| dDistOth     | distance-other            |
-|--------------|---------------------------|
-
- * Mesures **non-conforming** to [(Stirling, 2007)](https://doi.org/10.1098/rsif.2007.0213).
-
-| Paper        | Spreadheet                     |
-|--------------|--------------------------------|
-| dRelOverlap  | overlap                        |
-| dRelDistrib  | distance-between-distributions |                   |
-| dRelDist     | entropy                        |
-| dTTR         | type-token-ratio               |
-| dHuman       | human                          |
-| dOther       | other                          |
-|--------------|--------------------------------|
