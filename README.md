@@ -15,6 +15,7 @@ The team of paper annotators consists of:
 
 The correspondance between the column entitled _HOW: Family of diversity measures_ and the families of measures descrobed in the paper is the following:
  * Mesures conforming to [(Stirling, 2007)](https://doi.org/10.1098/rsif.2007.0213).
+
 --------------------------------------------
 | dRichness    | richness                  |
 | dBalance     | balance                   |
